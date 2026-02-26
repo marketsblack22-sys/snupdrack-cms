@@ -1,0 +1,28 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "contenido"
+    label: "Servicios"
+    files:
+      - name: "servicios"
+        label: "Lista de servicios"
+        file: "public/content/servicios.json"
+        format: "json"
+        fields:
+          - label: "items"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.servicio}} — ${{fields.precio}}"
+            fields:
+              - { label: "Servicio", name: "servicio", widget: "string" }
+              - { label: "Precio", name: "precio", widget: "number" }
+              - { label: "Duración", name: "duracion", widget: "string", required: false }
+              - { label: "Dispositivos", name: "dispositivos", widget: "number", required: false }
+              - { label: "Entrega", name: "entrega", widget: "string", required: false }
+              - { label: "Comentario", name: "comentario", widget: "string", required: false }
+              - { label: "Imagen", name: "imagen", widget: "image", required: false }

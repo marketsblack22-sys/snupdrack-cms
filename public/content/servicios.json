@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "servicio": "Netflix Premium",
+      "precio": 99,
+      "duracion": "1 MES",
+      "dispositivos": 1,
+      "entrega": "Acceso inmediato",
+      "comentario": "",
+      "imagen": ""
+    }
+  ]
+}
